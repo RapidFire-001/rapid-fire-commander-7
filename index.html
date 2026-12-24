@@ -454,7 +454,8 @@ window.OWNER_ART = {"screens/flash-usb.png": "data:image/png;base64,iVBORw0KGgoA
   }
   function find(value) {
     const phrase = norm(value);
-    const words = tokens(phrase);
+    const winError = /\bwinerror\s+(10061|10065)\b/.exec(phrase);
+    const words = winError ? [winError[1]] : tokens(phrase);
     if (!words.length) return [];
     const results = [];
     for (const item of index) {
