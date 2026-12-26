@@ -6,6 +6,8 @@ This is an early look at Rapid Fire Commander for the **JC1060P470C_I_W_Y**. Fir
 
 [Open searchable help](https://rapidfire-001.github.io/rapid-fire-commander-7/) · [Find a fault](https://rapidfire-001.github.io/rapid-fire-commander-7/#faults) · [Download offline help](Commander-7-Offline-Help.zip?raw=true)
 
+[Documentation licence](LICENSE.txt) · Rapid Fire’s documentation is free for **personal, private, non-commercial use only**. Business use requires separate written permission from Rapid Fire.
+
 ![Commander dashboard with example readings](Dashboard.png)
 
 ## Explore the display
@@ -25,4 +27,4 @@ For garage use, extract the complete offline ZIP and open **index.html**. The se
 
 The screen pictures use example readings. Features and menu details may change before release. The matching firmware, Commander implementation, Windows applications and flashing utility are excluded.
 
-© 2026 RapidFire. All rights reserved. Third-party names belong to their respective owners.
+© 2026 Rapid Fire. All rights reserved. Third-party names belong to their respective owners.
