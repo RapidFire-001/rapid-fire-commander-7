@@ -23,7 +23,7 @@ Prefer to leave the laptop at home? [Record on the SD card](https://rapidfire-00
 | [50-page owner’s handbook](Rapid-Fire-Commander-7-Handbook.pdf) | Power and Y-splitter diagrams, menus, ECU profiles, gauges, wireless and USB connections, SD recording and fault finding |
 | [Six-page Windows flash guide](Commander-7-Flash-Guide.pdf) | A preview of the update process for a compatible existing Commander. Wait for the matched firmware package and its final instructions. |
 
-For garage use, extract the complete offline ZIP and open **index.html**. The search and illustrations work locally. The [checksums](SHA256SUMS.txt) in this repository cover documentation files only.
+For garage use, extract the complete offline ZIP and open **index.html**. The search and illustrations work locally. Open **Documentation licence** at the foot of the guide or read the included **LICENSE.txt**. The [checksums](SHA256SUMS.txt) in this repository cover documentation files only.
 
 The screen pictures use example readings. Features and menu details may change before release. The matching firmware, Commander implementation, Windows applications and flashing utility are excluded.
 
